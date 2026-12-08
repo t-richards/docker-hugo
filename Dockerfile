@@ -1,8 +1,8 @@
 # Build tools
-FROM oven/bun:1.4.4-alpine AS bun
+FROM oven/bun:1.4.5-alpine AS bun
 
 # Runtime image
-FROM alpine:3.24
+FROM alpine:3.25
 
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/
 
