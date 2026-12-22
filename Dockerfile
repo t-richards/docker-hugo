@@ -18,6 +18,8 @@ RUN set -eux; \
 		--repository=http://dl-cdn.alpinelinux.org/alpine/edge/community \
 		hugo \
 	; \
+# 2. Add bunx alias
+	ln -s bun /usr/local/bin/bunx; \
 # 3. Show versions
 	hugo version; \
 	bun --version; \
